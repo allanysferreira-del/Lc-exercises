@@ -11,7 +11,7 @@ for (let h = 8; h <= 12; h++) {
 
         console.log(`${horaFormatada}: ${minFormatado}`);
         
-    }
+    } 
     
 }
 
